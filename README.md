@@ -75,6 +75,7 @@ Distribuído sob a licença **MIT**. Consulte o arquivo `LICENSE` para mais deta
 
 ## Autor
 
-Desenvolvido por **Rafael Henrique** — Técnico em Informática & estudante de Ciências da Computação.  
+Desenvolvido por **Rafael Henrique** — Técnico em Informática & estudante de Ciências da Computação.
+Projeto idealizado, testado e mantido por Rafael Henrique, com auxílio do Gemini Pro no desenvolvimento.
 [![GitHub](https://img.shields.io/badge/GitHub-Rfael--Watt-181717?style=flat-square&logo=github)](https://github.com/Rfael-Watt)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Henrique-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rafael-henrique-962143336)
