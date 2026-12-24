@@ -53,50 +53,17 @@ O projeto nasceu de uma necessidade prática no dia a dia de manutenção de com
 
 ---
 
-## Estrutura do Projeto
+## Download e Requisitos
 
-```text
-CAPRI_CS/
-├── MainWindow.xaml             # Interface WPF (layout dark e componentes visuais)
-├── Program.cs                  # Ciclo de vida da janela, estado da UI e animações adaptativas
-├── InstallModule.cs            # Automação pós-formatação, ajustes do sistema e barra de tarefas
-├── BackupModule.cs             # Backup/restauração via Robocopy, Wi-Fi, impressoras e resumo
-├── OptimizationModule.cs       # Limpeza paralela, efeitos visuais, inicialização e debloat
-├── SlowdownAnalyzerModule.cs   # Monitor ao vivo (CPU/RAM/Disco) e controle de inicialização
-├── DiagnosticModule.cs         # WMI/SMBIOS, sensores térmicos, BSOD e laudos TXT/HTML
-├── DiskXrayModule.cs           # Mapeamento de uso de espaço no disco C:
-├── HardwareTestsModule.cs      # Testes interativos de periféricos e hardware em bancada
-├── AutoUpdateModule.cs         # Verificação e download de releases no GitHub
-├── ProcessAndWebHelper.cs      # Gerenciamento de processos, timeouts, downloads e Robocopy
-├── MachineReportLogger.cs      # Histórico local das manutenções executadas na máquina
-├── NativeMethods.cs            # Interoperabilidade Win32 (P/Invoke)
-├── AssemblyInfo.cs             # Metadados e versionamento do executável
-├── app.manifest                # Elevação UAC, DPI PerMonitorV2 e suporte a caminhos longos
-└── Compilar_CAPRI.bat          # Build automatizado via csc.exe (sem depender do Visual Studio)
-```
+### Download
+Baixe o executável pronto (`CAPRI.exe`) na aba **[Releases](https://github.com/Rfael-Watt/capri-releases/releases)**.
 
----
-
-## Requisitos e Como Compilar
-
-### Requisitos para execução
+### Requisitos
 - Windows 10 ou Windows 11 (64 bits)
 - .NET Framework 4.8 (já incluso nativamente no Windows 10/11)
 - Execução como Administrador (necessária para rotinas de sistema, backup de drivers/serviços e diagnóstico WMI)
 
-### Download da versão compilada
-Baixe o executável pronto (`CAPRI.exe`) na aba **[Releases](https://github.com/Rfael-Watt/capri-releases/releases)**.
-
-### Compilando a partir do código-fonte
-Não é necessário instalar o Visual Studio ou SDKs externos — o próprio compilador nativo do .NET Framework 4.8 no Windows compila o projeto:
-
-```bat
-git clone [https://github.com/Rfael-Watt/capri-releases.git](https://github.com/Rfael-Watt/capri-releases.git)
-cd capri-releases/CAPRI_CS
-Compilar_CAPRI.bat
-```
-
-O script gera o `CAPRI.exe` otimizado na pasta, exibe o hash **SHA-256** e registra os atalhos `capri` e `relatoriocapri` no diálogo Executar (`Win+R`).
+> *Este repositório é dedicado à distribuição das versões compiladas (`Releases`) e documentação do projeto.*
 
 ---
 
@@ -108,6 +75,6 @@ Distribuído sob a licença **MIT**. Consulte o arquivo `LICENSE` para mais deta
 
 ## Autor
 
-Desenvolvido por **Rafael Henrique** — Técnico em Informática & estudante de Ciências da Computação.
-Linkedin:https://www.linkedin.com/in/rafael-henrique-962143336?utm_source=share_via&utm_content=profile&utm_medium=member_android
+Desenvolvido por **Rafael Henrique** — Técnico em Informática & estudante de Ciências da Computação.  
 [![GitHub](https://img.shields.io/badge/GitHub-Rfael--Watt-181717?style=flat-square&logo=github)](https://github.com/Rfael-Watt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Henrique-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rafael-henrique-962143336)
