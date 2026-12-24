@@ -108,5 +108,6 @@ Distribuído sob a licença **MIT**. Consulte o arquivo `LICENSE` para mais deta
 
 ## Autor
 
-Desenvolvido por **Rafael Henrique** — Técnico em Informática & estudante de Ciências da Computação.  
+Desenvolvido por **Rafael Henrique** — Técnico em Informática & estudante de Ciências da Computação.
+Linkedin:https://www.linkedin.com/in/rafael-henrique-962143336?utm_source=share_via&utm_content=profile&utm_medium=member_android
 [![GitHub](https://img.shields.io/badge/GitHub-Rfael--Watt-181717?style=flat-square&logo=github)](https://github.com/Rfael-Watt)
